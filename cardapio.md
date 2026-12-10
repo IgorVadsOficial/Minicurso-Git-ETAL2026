@@ -17,3 +17,4 @@
 - Refrigerante ...... R$ 5,00
 - Suco de caju ...... R$ 6,00
 - Suco de laranja ... R$ 7,00
+- Acai .............. R$ 12,00
