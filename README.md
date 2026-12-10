@@ -1,10 +1,10 @@
-# Git e GitHub sem medo
+# 🚀 Git e GitHub sem medo
 
 Material pratico do minicurso **Git e GitHub: do primeiro commit ao primeiro conflito**, realizado no ETAL 2026.
 
 Neste minicurso, todos os exercicios usam o projeto **Lanchonete do Commit**, disponibilizado neste repositorio. O objetivo e aprender o fluxo essencial de Git e GitHub criando commits, branches, merges, pull requests, reviews e resolvendo conflitos em equipe.
 
-## Objetivos
+## 🎯 Objetivos
 
 Ao final da pratica, voce tera conseguido:
 
@@ -17,7 +17,7 @@ Ao final da pratica, voce tera conseguido:
 - abrir, revisar e mesclar pull requests;
 - trabalhar em equipe com o GitHub Flow.
 
-## Requisitos
+## 🧰 Requisitos
 
 - Git instalado;
 - conta no GitHub;
@@ -30,7 +30,7 @@ Confira a instalacao:
 git --version
 ```
 
-## Configuracao inicial
+## ⚙️ Configuracao inicial
 
 Configure o Git com o nome e o e-mail da sua conta do GitHub:
 
@@ -48,7 +48,7 @@ Confira a configuracao:
 git config --global --list
 ```
 
-## Projeto da pratica
+## 🍔 Projeto da pratica
 
 O [cardapio.md](cardapio.md) representa o projeto da lanchonete. Ele deve ser modificado em varios momentos do minicurso para praticar commits, branches e conflitos.
 
@@ -59,9 +59,9 @@ git init lanchonete-do-commit
 cd lanchonete-do-commit
 ```
 
-## Roteiro da pratica
+## 🗺️ Roteiro da pratica
 
-### Nivel 1 - Primeiro commit
+### 🟢 Nivel 1 - Primeiro commit
 
 Crie o arquivo `cardapio.md`, adicione lanches, commits e bebidas. Depois adicione o arquivo `senha.txt` ao `.gitignore` e crie um `README.md`.
 
@@ -74,7 +74,7 @@ git log --oneline
 
 Checkpoint: o historico deve ter quatro commits e `senha.txt` nao deve aparecer em `git status`.
 
-### Nivel 2 - Ramificando
+### 🌿 Nivel 2 - Ramificando
 
 Nunca trabalhe diretamente na `main` para uma nova tarefa.
 
@@ -92,7 +92,7 @@ Crie outras branches para experimentar o fast-forward e o merge commit:
 git log --oneline --graph --all
 ```
 
-### Nivel 3 - GitHub
+### ☁️ Nivel 3 - GitHub
 
 Crie um repositorio vazio no GitHub com o nome `lanchonete-do-commit` e conecte o projeto local:
 
@@ -113,7 +113,7 @@ Depois faca um novo commit e envie:
 git push
 ```
 
-### Nivel 4 - Maquina do tempo
+### ⏪ Nivel 4 - Maquina do tempo
 
 Principais comandos de recuperacao:
 
@@ -134,7 +134,7 @@ git reflog
 - `git stash` guarda alteracoes temporariamente;
 - `git reflog` ajuda a encontrar commits perdidos.
 
-### Nivel 5 - Primeiro conflito
+### ⚔️ Nivel 5 - Primeiro conflito
 
 Crie uma branch e mude o preco do X-Burguer para R$ 18,00. Na `main`, mude a mesma linha para R$ 13,00 e tente o merge:
 
@@ -162,7 +162,7 @@ git merge --abort
 
 Teste o projeto antes e depois de finalizar o merge.
 
-### Nivel 6 - Pull request e review
+### 🤝 Nivel 6 - Pull request e review
 
 O GitHub Flow organiza o trabalho em equipe:
 
@@ -184,7 +184,7 @@ git push -u origin feature/acai
 
 Na descricao do PR, use `Closes #1` para fechar automaticamente a issue relacionada no merge.
 
-### Nivel 7 - Conflito em equipe
+### 👥 Nivel 7 - Conflito em equipe
 
 Quando dois desenvolvedores alteram a mesma linha, use o seguinte fluxo:
 
@@ -204,9 +204,9 @@ Nunca use `git push --force` em uma branch compartilhada como a `main`. Para uma
 git push --force-with-lease
 ```
 
-## Comandos essenciais
+## 💻 Comandos essenciais
 
-### Basico
+### 🧩 Basico
 
 ```bash
 git status
@@ -215,7 +215,7 @@ git commit -m "tipo: descricao"
 git log --oneline --graph --all
 ```
 
-### Branches
+### 🌲 Branches
 
 ```bash
 git switch -c nome-da-branch
@@ -224,7 +224,7 @@ git merge nome-da-branch
 git branch -d nome-da-branch
 ```
 
-### Remoto
+### 🌐 Remoto
 
 ```bash
 git clone URL
@@ -234,7 +234,7 @@ git push -u origin nome-da-branch
 git remote -v
 ```
 
-## Mensagens de commit
+## ✍️ Mensagens de commit
 
 Use Conventional Commits:
 
@@ -255,7 +255,7 @@ fix: corrige preco do X-Burguer
 docs: explica instalacao no README
 ```
 
-## Arquivo gitignore
+## 🚫 Arquivo gitignore
 
 Nunca envie senhas, tokens ou arquivos `.env`.
 
@@ -276,7 +276,7 @@ git rm --cached arquivo
 
 Adicione o arquivo ao `.gitignore` e troque imediatamente a senha ou o token, pois ele pode continuar no historico.
 
-## Recursos
+## 📚 Recursos
 
 - [Documentacao oficial do Git](https://git-scm.com/doc)
 - [Livro Pro Git em portugues](https://git-scm.com/book/pt-br/v2)
