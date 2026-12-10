@@ -2,7 +2,7 @@
 
 ## Lanches
 
-- X-Burguer ........ R$ 15,00
+- X-Burguer ........ R$ 13,00
 
 ## Combos
 
