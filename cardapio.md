@@ -8,10 +8,6 @@
 
 - X-Burguer + refrigerante R$ 16,00
 
-## Lanches especiais
-
-- Pastel de vento ........ R$ 9,00
-
 ## Bebidas
 
 - Refrigerante ...... R$ 5,00
