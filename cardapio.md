@@ -3,3 +3,8 @@
 ## Lanches
 
 - X-Burguer ........ R$ 13,00
+
+## Bebidas
+
+- Refrigerante ...... R$ 5,00
+- Suco de caju ...... R$ 6,00
