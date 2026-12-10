@@ -4,6 +4,10 @@
 
 - X-Burguer ........ R$ 13,00
 
+## Combos
+
+- X-Burguer + refrigerante R$ 16,00
+
 ## Bebidas
 
 - Refrigerante ...... R$ 5,00
